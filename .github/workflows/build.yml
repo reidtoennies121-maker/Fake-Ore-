@@ -10,5 +10,6 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '9.2.1' }
       - run: gradle build
+        working-directory: bait-ore
       - uses: actions/upload-artifact@v4
-        with: { name: bait-ore, path: build/libs/*.jar }
+        with: { name: bait-ore, path: bait-ore/build/libs/*.jar }
