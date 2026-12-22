@@ -1,0 +1,11 @@
+name: BaitOre
+version: 1.0.0
+main: me.baitore.BaitOre
+api-version: '1.21'
+commands:
+  baitore:
+    usage: /baitore <player>
+    permission: baitore.use
+permissions:
+  baitore.use:
+    default: op
